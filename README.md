@@ -18,8 +18,8 @@ Write your tasks like you're penning them in the Room of Requirement, and cast t
 
 ## 🧪 Live Demo
 
-🔮 [Live Page](https://todo-app.aopv.dev)  
-📜 [GitHub Repo](https://github.com/aopv/todo-app)
+🔮 [Live Page](https://todo-app.apoorvdarshan.com)  
+📜 [GitHub Repo](https://github.com/apoorvdarshan/todo-app)
 
 ---
 
@@ -40,7 +40,7 @@ Write your tasks like you're penning them in the Room of Requirement, and cast t
 
 ## 👦 Wizard Behind the Code
 
-Made by [Apoorv Darshan](https://github.com/aopv)  
+Made by [Apoorv Darshan](https://github.com/apoorvdarshan)  
 Drop a ⭐ if you like the project or want to contribute!
 
 ---
