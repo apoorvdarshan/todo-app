@@ -207,3 +207,13 @@ body > input {
 body > button {
   width: auto;
 }
+
+/* Visitor count at the foot of the page */
+.visit-count {
+  width: auto;
+  /* auto top margin keeps it at the bottom of the screen; the bottom margin
+     makes up for the body's 20px padding, so it shows without scrolling */
+  margin: auto 0 40px;
+  font-size: 16px;
+  color: rgba(211, 166, 37, 0.6);
+}
