@@ -1,48 +1,30 @@
-# ⚡ Harry Potter Themed To-Do App
+# ⚡ Harry Potter–themed to-do app
 
-✨ A spellbinding To-Do App created with **HTML**, **CSS**, and **JavaScript**, inspired by the magical world of **Harry Potter**.
+A scratchpad for quick tasks, styled in Hogwarts house colors and built with HTML, CSS, and vanilla JavaScript.
 
-Write your tasks like you're penning them in the Room of Requirement, and cast the `DELETE` spell to vanish them instantly! 💫
+[Open the live demo](https://todo-app.apoorvdarshan.com) · [View the source](https://github.com/apoorvdarshan/todo-app)
 
----
+Type `Return library books` and click **Add Task**. Your task appears below **Eat** and **Sleep**. Click **Delete** beside any task to make it disappear.
 
-## 🧙 Features
+**Reloading resets the list.** Tasks live only on the current page. The app never sends task text to a server.
 
-- Enchanting UI with glowing Hogwarts vibes
-- Add tasks magically 🪄
-- Delete tasks with a single spell
-- Pure HTML, CSS & JavaScript – no libraries
-- Fully responsive
+![Animated preview of the Hogwarts-themed task list with gold lettering and green Delete buttons](https://github.com/user-attachments/assets/b82e14ec-e295-4d23-bf91-4950feeca551)
 
----
+## Run locally
 
-## 🧪 Live Demo
+```sh
+git clone https://github.com/apoorvdarshan/todo-app.git
+cd todo-app
+```
 
-🔮 [Live Page](https://todo-app.apoorvdarshan.com)  
-📜 [GitHub Repo](https://github.com/apoorvdarshan/todo-app)
+Open `index.html` in your browser. No build step or local server is required. The fonts and background pattern load from the web.
 
----
+## How it works
 
-## 🧰 Technologies Used
+- [index.html](index.html) defines the input, **Add Task** button, and two starter tasks.
+- [style.css](style.css) pairs Hufflepuff gold with Ravenclaw blue and animates each new task as it appears.
+- [app.js](app.js) creates a list item and clears the input on each addition. A single click listener on the list handles **Delete** for both starter tasks and newly added ones.
 
-- HTML5
-- CSS3 (Custom dark magic UI styling)
-- Vanilla JavaScript
+The live demo uses local storage to remember the day of your last counted visit. The visitor counter stays off when you open the file locally.
 
----
-
-## 📸 Preview
-
-![todoapp-ezgif com-video-to-gif-converter (1)](https://github.com/user-attachments/assets/b82e14ec-e295-4d23-bf91-4950feeca551)
-
-
----
-
-## 👦 Wizard Behind the Code
-
-Made by [Apoorv Darshan](https://github.com/apoorvdarshan)  
-Drop a ⭐ if you like the project or want to contribute!
-
----
-
-> _"Happiness can be found even in the darkest of times, if one only remembers to turn on the light."_ – Dumbledore ✨
+Made by [Apoorv Darshan](https://github.com/apoorvdarshan) · [MIT License](LICENSE)
