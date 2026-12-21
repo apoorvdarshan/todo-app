@@ -27,7 +27,7 @@ ul.addEventListener("click", function (e) {
 // later loads only read the count. If it can't be loaded, nothing is shown.
 (function () {
   const VISITS_URL = "https://visits.apoorvdarshan.com/v1/todo-app";
-  const VISIT_DAY_KEY = "visit-day";
+  const VISIT_DAY_KEY = "todo-app:visit-day";
   const visitCount = document.querySelector(".visit-count");
 
   if (
