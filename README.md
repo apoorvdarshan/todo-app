@@ -18,7 +18,7 @@ Write your tasks like you're penning them in the Room of Requirement, and cast t
 
 ## 🧪 Live Demo
 
-🔮 [Live Page](https://apoorvdarshan.github.io/todo-app/)  
+🔮 [Live Page](https://todo-app.apoorvdarshan.com/)  
 📜 [GitHub Repo](https://github.com/apoorvdarshan/todo-app)
 
 ---
