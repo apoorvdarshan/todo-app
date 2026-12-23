@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://todo-app.apoorvdarshan.com/sitemap.xml
